@@ -37,9 +37,10 @@ jobs:
 
       - name: Add Capacitor Android & sync
         run: |
-          npm install --no-save @capacitor/core@7 @capacitor/cli@7 @capacitor/android@7
-          npx cap add android
-          npx cap sync android
+          pnpm add @capacitor/core@7 @capacitor/android@7
+          pnpm add -D @capacitor/cli@7
+          pnpm exec cap add android
+          pnpm exec cap sync android
           # Force dark status bar & navigation bar colors
           mkdir -p android/app/src/main/res/values
           cat > android/app/src/main/res/values/colors.xml <<'EOF'
