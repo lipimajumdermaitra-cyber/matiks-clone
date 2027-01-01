@@ -1,0 +1,11 @@
+{
+  "appId": "com.matiks.clone",
+  "appName": "Matiks",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#0d0d0d"
+  }
+}
